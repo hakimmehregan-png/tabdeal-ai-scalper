@@ -1,0 +1,1 @@
+# tabdeal-ai-scalper
